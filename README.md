@@ -22,7 +22,7 @@
   
   <br/><br/><br/>
 </div>
-
+ -->
 <h2 align="center">⚡ Stats ⚡</h2>
 <br>
 <div align=center>
@@ -36,7 +36,7 @@
 <br/><br/>
 
 <hr/>
- -->
+
 
 <div align="center"> 
   <a href="mailto:kiarash.sh1383@gmail.com">
